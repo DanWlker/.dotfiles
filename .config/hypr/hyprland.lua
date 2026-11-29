@@ -292,8 +292,8 @@ hl.bind(mainMod .. " + ALT + left", hl.dsp.window.resize({ x = -20, y = 0, relat
 hl.bind(mainMod .. " + ALT + right", hl.dsp.window.resize({ x = 20, y = 0, relative = true }))
 -- hl.bind(mainMod .. " + ALT + left", hl.dsp.layout("colresize -conf")) -- only works with scroll
 -- hl.bind(mainMod .. " + ALT + right", hl.dsp.layout("colresize +conf")) -- only works with scroll
-hl.bind(mainMod .. " + ALT + up", hl.dsp.window.resize({ x = 0, y = -20, relative = true }))
-hl.bind(mainMod .. " + ALT + down", hl.dsp.window.resize({ x = 0, y = 20, relative = true }))
+hl.bind(mainMod .. " + ALT + up", hl.dsp.window.resize({ x = 0, y = 20, relative = true }))
+hl.bind(mainMod .. " + ALT + down", hl.dsp.window.resize({ x = 0, y = -20, relative = true }))
 
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
