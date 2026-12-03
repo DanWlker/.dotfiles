@@ -376,6 +376,7 @@ hl.window_rule({
 hl.window_rule({
 	name = "hide-xwaylandvideobridge",
 	match = { class = "(xwaylandvideobridge)" },
+	tag = "+hide_in_bar", -- Caelestia leaves it out of the bar, window switcher and overview
 	opacity = "0.0",
 	no_initial_focus = true,
 	no_focus = true,
