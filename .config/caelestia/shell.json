@@ -56,6 +56,17 @@
             {
                 "command": [
                     "autocomplete",
+                    "calc"
+                ],
+                "dangerous": false,
+                "description": "Do simple maths equations (powered by Qalc)",
+                "enabled": true,
+                "icon": "calculate",
+                "name": "Calculator"
+            },
+            {
+                "command": [
+                    "autocomplete",
                     "scheme"
                 ],
                 "dangerous": false,
@@ -63,6 +74,17 @@
                 "enabled": true,
                 "icon": "palette",
                 "name": "Scheme"
+            },
+            {
+                "command": [
+                    "autocomplete",
+                    "places"
+                ],
+                "dangerous": false,
+                "description": "Open a folder or bookmark in the file manager",
+                "enabled": true,
+                "icon": "folder",
+                "name": "Places"
             },
             {
                 "command": [
