@@ -260,8 +260,14 @@ hl.bind(
 -- Caelestia's region picker on a frozen screen, copied to the clipboard
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.global("caelestia:screenshotFreezeClip"))
 -- hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- not applicable to master slave
-hl.bind(mainMod .. " + TAB", hl.dsp.focus({ workspace = "e+1" }))
-hl.bind(mainMod .. " + SHIFT + TAB", hl.dsp.focus({ workspace = "e-1" }))
+-- Caelestia's workspace overview
+hl.bind(mainMod .. " + TAB", hl.dsp.global("caelestia:overview"))
+-- Caelestia's window switcher: Tab steps while Alt is held, releasing Alt picks the window. The Alt binds pass the key
+-- on to apps; the shell acts when the key is let go (a release bind can't match, Alt is no longer held by then)
+hl.bind("ALT + TAB", hl.dsp.global("caelestia:switcherNext"))
+hl.bind("ALT + SHIFT + TAB", hl.dsp.global("caelestia:switcherPrev"))
+hl.bind("Alt_L", hl.dsp.global("caelestia:switcherCommit"), { ignore_mods = true, non_consuming = true })
+hl.bind("Alt_R", hl.dsp.global("caelestia:switcherCommit"), { ignore_mods = true, non_consuming = true })
 
 -- Overwrite ctrl c ctrl v
 hl.bind(mainMod .. " + C", hl.dsp.send_shortcut({ mods = "CTRL", key = "Insert" }), { description = "Universal copy" })
